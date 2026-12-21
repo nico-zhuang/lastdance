@@ -1,4 +1,4 @@
 interface:
   display_name: "Last Dance"
-  short_description: "交付前的最后一遍正文清洗，去掉 AI 腔和无效废话"
-  default_prompt: "Use $last-dance 清洗这段正文，保留原有事实、术语和结构。"
+  short_description: "交付前清洗文案与方案视觉排版，保留事实和必要证据"
+  default_prompt: "Use $last-dance 对已有成稿去 AI 味；纯文字清洗正文，有实际版面的正式方案同时按五项排版原则处理并验收，遵守用户指定范围。"
